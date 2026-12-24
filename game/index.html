@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Tidebound — The Lantern Archipelago</title>
+<meta name="description" content="An open world game: walk six islands, sail the sea between them, follow the chart route and relight the three beacons.">
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #0a2140;
+    overflow: hidden;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #wrap {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(1200px 700px at 50% 38%, #175d80 0%, #0a2140 72%);
+  }
+  canvas {
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    display: block;
+    touch-action: none;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.55);
+    border-radius: 6px;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Tidebound open world game"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+{"description":"Tidebound — an open world game for the make.fun best-open-world-game bounty. No dependencies; Node 22 runs main.ts and serve.ts as they are.","license":"MIT","name":"tidebound-lantern-archipelago","private":true,"scripts":{"hand-in":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","play":"node serve.ts"},"type":"module","version":"1.0.0"}
